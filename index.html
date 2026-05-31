@@ -1,193 +1,86 @@
-<!DOCTYPE html>
+<!DOCTYPE html> 
 <html lang="en">
-<head>
+<head> 
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>HealthFit - Fitness App</title>
 
-<style>
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:Arial, sans-serif;
-}
 
+<style> 
 body{
-    background:#f5f7fa;
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f4f7f9;
+    color:#333;
 }
 
 header{
     background:#00b894;
     color:white;
-    padding:20px;
     text-align:center;
+    padding:60px 20px;
 }
 
-.container{
-    max-width:900px;
+header h1{
+    font-size:3rem;
+    margin:0;
+}
+
+header p{
+    font-size:1.2rem;
+}
+
+section{
+    max-width:1000px;
     margin:auto;
-    padding:20px;
+    padding:50px 20px;
+}
+
+    .card-container{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
 }
 
 .card{
+    flex:1;
+    min-width:250px;
     background:white;
-    padding:20px;
-    border-radius:12px;
-    margin-bottom:20px;
-    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    border-radius:15px;
+    padding:25px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
 }
 
-h2{
-    margin-bottom:15px;
-    color:#00b894;
-}
 
-input{
-    width:100%;
-    padding:12px;
-    margin:10px 0;
-    border:1px solid #ddd;
-    border-radius:8px;
-}
 
-button{
-    width:100%;
-    padding:12px;
-    background:#00b894;
-    color:white;
-    border:none;
-    border-radius:8px;
-    cursor:pointer;
-    font-size:16px;
-}
 
-button:hover{
-    background:#00997a;
-}
 
-.result{
-    margin-top:15px;
-    font-size:18px;
-    font-weight:bold;
-}
 
-.workout{
-    display:flex;
-    justify-content:space-between;
-    padding:10px;
-    margin:8px 0;
-    background:#f1f1f1;
-    border-radius:8px;
-}
 
-footer{
-    text-align:center;
-    padding:20px;
-    color:#666;
-}
-</style>
-</head>
 
-<body>
 
-<header>
-    <h1>🏋️ HealthFit</h1>
-    <p>Your Personal Fitness Companion</p>
-</header>
 
-<div class="container">
 
-    <!-- BMI Calculator -->
-    <div class="card">
-        <h2>BMI Calculator</h2>
 
-        <input type="number" id="weight" placeholder="Weight (kg)">
-        <input type="number" id="height" placeholder="Height (cm)">
 
-        <button onclick="calculateBMI()">Calculate BMI</button>
 
-        <div class="result" id="bmiResult"></div>
-    </div>
 
-    <!-- Daily Workout Plan -->
-    <div class="card">
-        <h2>Today's Workout Plan</h2>
 
-        <div class="workout">
-            <span>Push Ups</span>
-            <span>3 x 15</span>
-        </div>
 
-        <div class="workout">
-            <span>Squats</span>
-            <span>3 x 20</span>
-        </div>
 
-        <div class="workout">
-            <span>Plank</span>
-            <span>60 sec</span>
-        </div>
 
-        <div class="workout">
-            <span>Jumping Jacks</span>
-            <span>3 x 30</span>
-        </div>
-    </div>
 
-    <!-- Water Tracker -->
-    <div class="card">
-        <h2>Water Intake Tracker</h2>
 
-        <p>Glasses Drank Today:</p>
 
-        <h1 id="waterCount">0</h1>
 
-        <button onclick="addWater()">+ Add Glass</button>
-    </div>
 
-</div>
 
-<footer>
-    © 2026 HealthFit Fitness App
-</footer>
 
-<script>
-function calculateBMI() {
-    let weight = document.getElementById("weight").value;
-    let height = document.getElementById("height").value / 100;
 
-    if(weight === "" || height === "") {
-        document.getElementById("bmiResult").innerHTML =
-        "Please enter weight and height.";
-        return;
-    }
 
-    let bmi = (weight / (height * height)).toFixed(1);
 
-    let status = "";
 
-    if (bmi < 18.5) {
-        status = "Underweight";
-    } else if (bmi < 25) {
-        status = "Normal";
-    } else if (bmi < 30) {
-        status = "Overweight";
-    } else {
-        status = "Obese";
-    }
 
-    document.getElementById("bmiResult").innerHTML =
-    `BMI: ${bmi} (${status})`;
-}
 
-let water = 0;
 
-function addWater() {
-    water++;
-    document.getElementById("waterCount").innerHTML = water;
-}
-</script>
-
-</body>
-</html>
+    
